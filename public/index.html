@@ -165,7 +165,7 @@ const THINK={en:'Checking…',hi:'जांच रहा हूं…',te:'చ�
 const LN={en:'English',hi:'Hindi',te:'Telugu',ta:'Tamil'};
 const RANK={safe:0,sus:1,scam:2};
 
-function classify(t){let s=0;SIG.forEach(([re,w])=>{if(re.test(t))s+=w});return s>=4?'scam':s>=2?'sus':'safe'}
+function classify(t){let s=0;SIG.forEach(([re,w])=>{if(re.test(t))s+=w});return s>=4?'scam':s>=1?'sus':'safe'}
 
 function speak(txt){
   if(!('speechSynthesis' in window))return;
